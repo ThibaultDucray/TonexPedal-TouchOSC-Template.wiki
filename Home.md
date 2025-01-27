@@ -6,7 +6,7 @@ This is the documentation to use the ToneX Pedal TouchOSC layout.
 
 First, download and install TouchOSC for the needed platform on the [Hexler website](https://hexler.net/touchosc). TouchOSC looks and behaves the same on all classic platforms (Windows, MacOs, iOS, Android).
 
-Then, download the latest version of the layout, open it into TouchOSC, and "run" it, which means click on the right arrow icon (looks like a "play" button), or Ctrl+E on the keyboard.
+Then, download the latest version of the layout [in the releases section](https://github.com/ThibaultDucray/TonexPedal-TouchOSC-Template/releases), open it into TouchOSC, and "run" it, which means click on the right arrow icon (looks like a "play" button), or Ctrl+E on the keyboard.
 
 On the ToneX Pedal, adjust the MIDI parameters (and the MIDI channel). Then on the layout, in the upper right corner, adjust the MIDI channel to the one set on the ToneX Pedal.
 
