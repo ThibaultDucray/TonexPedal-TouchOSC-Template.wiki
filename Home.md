@@ -1,0 +1,26 @@
+# Tonex Pedal TouchOSC layout user guide
+
+This is the documentation to use the Tonex Pedal TouchOSC layout.
+
+# Installation
+
+First, download and install TouchOSC for the needed platform on the [Hexler website](https://hexler.net/touchosc). TouchOSC looks and behaves the same on all classic platforms (Windows, MacOs, iOS, Android).
+
+Then, download the latest version of the layout, open it into TouchOSC, and "run" it, which means click on the right arrow icon (looks like a "play" button), or Ctrl+E on the keyboard.
+
+# Overview
+
+
+
+There are 3+1 sections in the screen:
+1. Tonex Amplifier: this is where you tweak the parameters for gain, model volume, equalizer.
+2. Tonex Pedalboard: this is where you adjust the parameters for the effects (noise gate, compressor, modulations, delays, reverbs).
+3. Presets Manager: this tools allows you to store (save) and load the settings of the Pedalboard section.
+4. The upper right corner shows some MIDI helping tools.
+
+# Section 1: Tonex Amplifier
+
+Adjust all parameters for the ToneX Model you're using:
+- Gain: same as the Gain button of your pedal
+- Model Volume: same as the parameter of the same name of your pedal
+- Equalizer, including:
