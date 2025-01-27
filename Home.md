@@ -8,6 +8,8 @@ First, download and install TouchOSC for the needed platform on the [Hexler webs
 
 Then, download the latest version of the layout, open it into TouchOSC, and "run" it, which means click on the right arrow icon (looks like a "play" button), or Ctrl+E on the keyboard.
 
+On the ToneX Pedal, adjust the MIDI parameters (and the MIDI channel). Then on the layout, in the upper right corner, adjust the MIDI channel to the one set on the ToneX Pedal.
+
 # Overview
 
 
@@ -52,3 +54,24 @@ On the lower part of the Modulations subsection is a selector to chose between C
 Clicking on this selector will chose the effect and send a message to the ToneX Pedal, and also open the corresponding page in the middle of the section, allowing the parameters of the effect to be set.
 
 Notice that you can set all parameters directly in the corresponding page, but the selection of the modulation effect is only affected by the selector in the bottom of the section.
+
+## Delays
+
+To turn on/off the Delay effect, use the toggle button above its name. The other toggle button lets you chose if you want it to be before (Pre) or after (Post) the amp.
+
+On the lower part of the Modulations subsection is a selector to chose between Digital Delay and Tape Delay.
+Clicking on this selector will chose the effect and send a message to the ToneX Pedal, and also open the corresponding page in the middle of the section, allowing the parameters of the effect to be set.
+
+Notice that you can set all parameters directly in the corresponding page, but the selection of the delay effect is only affected by the selector in the bottom of the section.
+
+## Reverbs
+
+To turn on/off the Reverb effect, use the toggle button above its name. The other toggle button lets you chose if you want it to be after (Post) the amp, or after (Last) the complete signal chain.
+
+On the lower part of the Reverbs subsection is a selector to chose between Spring 1, Spring 2, Spring 3, Spring 4, Room and Plate.
+Clicking on this selector will chose the effect and send a message to the ToneX Pedal, and also open the corresponding page in the middle of the section, allowing the parameters of the effect to be set.
+
+Notice that you can set all parameters directly in the corresponding page, but the selection of the delay effect is only affected by the selector in the bottom of the section.
+
+# Section 3: Presets Manager
+
