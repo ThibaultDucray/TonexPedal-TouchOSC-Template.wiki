@@ -107,4 +107,19 @@ The 5 controlers in the lower right corner of the Presets section are your tools
 
 I know it will be fastidious, but it's a tool.
 
-**for advanced users**: if you feel upset with this naming tool (I understand), you can directly edit the TAG property of the name label. You will find the 20 numbers followed by their 20 names. Please respect the syntax with the " and { characters, and everything will be fine.
+**For advanced users**: if you feel upset with this naming tool (I understand), you can directly edit the TAG property of the name label. You will find the 20 numbers followed by their 20 names. Please respect the syntax with the " and { characters, and everything will be fine.
+
+## Save your changes
+
+**Warning**: Remember your presets and their names are only stored in the TouchOSC layout file. Save it on your computer or tablet.
+
+## Auto load
+
+Want to load the presets automatically when rotating the presets encoder? Click the small "Auto load" toggle.
+
+# MIDI helping tools
+
+This last section in the upper right corner gives you 3 useful features:
+* MIDI send all: as described above, this button sends all the current Pedalboard parameters to the ToneX Pedal, allowing you to start from a known position. It is helpful when you suspect something was not synchronized with the pedal.
+* Auto [MIDI send all] toggle button: if selected, this feature lets you 
+* MIDI channel: this encoder lets you select the current MIDI channel of your ToneX Pedal.
