@@ -73,5 +73,38 @@ Clicking on this selector will chose the effect and send a message to the ToneX 
 
 Notice that you can set all parameters directly in the corresponding page, but the selection of the delay effect is only affected by the selector in the bottom of the section.
 
+## Warning
+
+**Warning:** Once again these parameters are not read from the ToneX Pedal, they are here to avoid using the (sometimes) complex menu system of the pedal, and rely on a more friendly graphical interface, and the presets system (see below).
+
 # Section 3: Presets Manager
 
+This one is a bit tricky to understand, but I hope you will love it.
+
+## Save a Pedalboard preset
+
+You absolutely LOVE the pedalboard settings you just created? Save it to apply it easily on another Tone Model of your ToneX Pedal.
+
+Using the circular selector (an encoder),  chose one of the 20 presets, and click the Save button. That's all... in fact not really: also save (Ctrl+S) your layout. Because the presets are saved in your TouchOSC layout, not in your ToneX Pedal (unless you save it into the ToneX Pedal, but that's not my purpose here).
+
+## Load a Pedalboard preset
+
+This is the reverse operation of the previous one.
+
+Using the circular selector (an encoder),  chose one of the 20 presets, and click the Load button. It will load the parameters in the Pedalboard section, but also send the corresponding MIDI messages to the pedal. That's all... in fact not really: you might need to send again all parameters into the pedal (in case you changed the current patch on the pedal). To (re)send all MIDI parameters, click on the "MIDI send all" button in the upper right corner.
+
+## Rename a preset
+
+Another tricky situation: change the name.
+
+"Hey! I have a keyboard on my computer, why not use it?!" Because TouchOSC doesn't implement this feature. Thus, I created an old style system to create a name...
+
+The 5 controlers in the lower right corner of the Presets section are your tools to create a name:
+* the letter in the center of the cross is the next letter to be append to the name
+* the Up (+) and Down (-) arrows change the letter (A -> B -> C -> ...)
+* the [+] button appends the letter at the end of the current name
+* the[<] (backspace) button deletes the last character of the current name
+
+I know it will be fastidious, but it's a tool.
+
+**for advanced users**: if you feel upset with this naming tool (I understand), you can directly edit the TAG property of the name label. You will find the 20 numbers followed by their 20 names. Please respect the syntax with the " and { characters, and everything will be fine.
