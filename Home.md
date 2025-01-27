@@ -140,6 +140,13 @@ This last section in the upper right corner gives you 3 useful features:
 * Auto [MIDI send all] toggle button: when selected, every time you change the current program on the ToneX Pedal, all the pedalboard parameters will be sent in the pedal. Why that? You adjusted a perfect pedalboard setting for a song including mod, delay, reverb [...], and you plan to select the right Tone Model? It will be very helpful.
 * MIDI channel: this encoder lets you select the current MIDI channel of your ToneX Pedal.
 
+# Specific MIDI features
+
+By sending specific messages from an external MIDI controller to TouchOSC on channel 5, you can control 3 functionalities of this layout:
+1. Load a specific preset (equivalent to a move of the Presets encoder): send a Program Change message with the number of the desired preset (channel 5 PC <presetNumber>). Use in combination with the "Auto load" toggle.
+2. Load the selected preset (equivalent to a click on the "Load" button, useful if you don't like the "Auto load" toggle): send a Control Change message on controller 1 with data set to 0 (channel 5 CC 1 0)
+3. Force the sending of the whole parameters via MIDI (equivalent to a click on the "MIDI send all" button): send a Control Change message on controller 0 with data set to 0 (channel 5 CC 0 0)
+
 # Enjoy
 
 Hope you'll enjoy using this layout.
