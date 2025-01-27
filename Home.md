@@ -21,6 +21,10 @@ There are 3+1 sections in the screen:
 # Section 1: Tonex Amplifier
 
 Adjust all parameters for the ToneX Model you're using:
-- Gain: same as the Gain button of your pedal
-- Model Volume: same as the parameter of the same name of your pedal
-- Equalizer, including:
+* Gain: same as the Gain button of your pedal
+* Model Volume: same as the parameter of the same name of your pedal
+* Presence, Depth: same as the parameters of the same names of your pedal
+* Equalizer, including:
+  * Bass, Middle, Treble: same as the buttons of your pedal
+  * Pre / Post toggle: where to put the equalizer in the signal chain (before or after the Tone Model)
+  * Bass frequency, Middle frequency, Treble frequency, Mid Q: fine tuning of the equalizer, see ToneX Pedal documentation
