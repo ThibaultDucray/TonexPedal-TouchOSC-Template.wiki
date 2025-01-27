@@ -130,6 +130,8 @@ I know it will be fastidious, but it's a tool.
 ## Auto load
 
 Want to load the presets automatically when rotating the presets encoder? Click the small "Auto load" toggle.
+<img width="346" alt="Presets section autoload" src="https://github.com/user-attachments/assets/118fa51c-4d5c-48bb-a419-28b5231dea28" />
+
 
 # MIDI helping tools
 
