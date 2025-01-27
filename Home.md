@@ -1,6 +1,6 @@
-# Tonex Pedal TouchOSC layout user guide
+# ToneX Pedal TouchOSC layout user guide
 
-This is the documentation to use the Tonex Pedal TouchOSC layout.
+This is the documentation to use the ToneX Pedal TouchOSC layout.
 
 # Installation
 
@@ -28,3 +28,20 @@ Adjust all parameters for the ToneX Model you're using:
   * Bass, Middle, Treble: same as the buttons of your pedal
   * Pre / Post toggle: where to put the equalizer in the signal chain (before or after the Tone Model)
   * Bass frequency, Middle frequency, Treble frequency, Mid Q: fine tuning of the equalizer, see ToneX Pedal documentation
+
+Warning: these parameters are not read from the ToneX Pedal, they are here to avoid using the (sometimes) complex menu system of the pedal, and rely on a more friendly graphical interface.
+
+# Section 2: Tonex Pedalboard
+
+Here we go on a new philosophy of the ToneX Pedal: I consider the effects (noise gate, compressor, modulations, delays, reverbs) as a pedalboard, with pedals acting independently of the current Tone Model. It behaves just like it would on a real amp, with pedals before or after the amp.
+
+First, the Pedalboard section includes the BPM setting (and a button for Tap Tempo).
+Then it contains subsections described below.
+
+## Noise Gate and Compressor
+
+To turn on/off the Noise Gate, use the toggle button above its name. Just like on the real pedal, you can adjust the threshold, release and depth parameters.
+
+To turn on/off the Compressor, use the toggle button above its name. The other toggle button lets you chose if you want it to be before (Pre) or after (Post) the amp. Just like on the real pedal, you can adjust the threshold, gain and attack parameters.
+
+## 
