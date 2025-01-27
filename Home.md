@@ -15,12 +15,12 @@ On the ToneX Pedal, adjust the MIDI parameters (and the MIDI channel). Then on t
 <img width="1897" alt="ToneX-controler-4-3" src="https://github.com/user-attachments/assets/c8b69d07-b972-4dae-ae39-837feee9ab58" />
 
 There are 3+1 sections in the screen:
-1. Tonex Amplifier: this is where you tweak the parameters for gain, model volume, equalizer.
-2. Tonex Pedalboard: this is where you adjust the parameters for the effects (noise gate, compressor, modulations, delays, reverbs).
+1. ToneX Amplifier: this is where you tweak the parameters for gain, model volume, equalizer.
+2. ToneX Pedalboard: this is where you adjust the parameters for the effects (noise gate, compressor, modulations, delays, reverbs).
 3. Presets Manager: this tools allows you to store (save) and load the settings of the Pedalboard section.
 4. The upper right corner shows some MIDI helping tools.
 
-# Section 1: Tonex Amplifier
+# Section 1: ToneX Amplifier
 
 <img width="1071" alt="Amp section" src="https://github.com/user-attachments/assets/94aecba3-3876-4770-b915-2481d8aaf485" />
 
@@ -35,7 +35,7 @@ Adjust all parameters for the ToneX Model you're using:
 
 **Warning:** these parameters are not read from the ToneX Pedal, they are here to avoid using the (sometimes) complex menu system of the pedal, and rely on a more friendly graphical interface.
 
-# Section 2: Tonex Pedalboard
+# Section 2: ToneX Pedalboard
 
 <img width="1761" alt="Pedalboard section" src="https://github.com/user-attachments/assets/2b577e6e-dab1-48cb-80a0-481b4e0f473e" />
 
