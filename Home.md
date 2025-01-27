@@ -147,6 +147,8 @@ By sending specific messages from an external MIDI controller to TouchOSC on cha
 2. Load the selected preset (equivalent to a click on the "Load" button, useful if you don't like the "Auto load" toggle): send a Control Change message on controller 1 with data set to 0 (channel 5 CC 1 0)
 3. Force the sending of the whole parameters via MIDI (equivalent to a click on the "MIDI send all" button): send a Control Change message on controller 0 with data set to 0 (channel 5 CC 0 0)
 
+And, as described above, if your ToneX Pedal is configured to send the Program Changes, you can enable the layout to re-send the pedalboard parameters after changing the patch on the pedal ("Auto [MIDI send all]" toggle).
+
 # Enjoy
 
 Hope you'll enjoy using this layout.
