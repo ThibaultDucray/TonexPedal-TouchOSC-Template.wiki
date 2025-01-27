@@ -121,5 +121,10 @@ Want to load the presets automatically when rotating the presets encoder? Click 
 
 This last section in the upper right corner gives you 3 useful features:
 * MIDI send all: as described above, this button sends all the current Pedalboard parameters to the ToneX Pedal, allowing you to start from a known position. It is helpful when you suspect something was not synchronized with the pedal.
-* Auto [MIDI send all] toggle button: if selected, this feature lets you 
+* Auto [MIDI send all] toggle button: when selected, every time you change the current program on the ToneX Pedal, all the pedalboard parameters will be sent in the pedal. Why that? You adjusted a perfect pedalboard setting for a song including mod, delay, reverb [...], and you plan to select the right Tone Model? It will be very helpful.
 * MIDI channel: this encoder lets you select the current MIDI channel of your ToneX Pedal.
+
+# Enjoy
+
+Hope you'll enjoy using this layout.
+
