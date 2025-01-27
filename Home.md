@@ -128,3 +128,6 @@ This last section in the upper right corner gives you 3 useful features:
 
 Hope you'll enjoy using this layout.
 
+# Wanna say thank you?
+
+Listen to our music! https://walruspark.co/
