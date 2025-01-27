@@ -29,7 +29,7 @@ Adjust all parameters for the ToneX Model you're using:
   * Pre / Post toggle: where to put the equalizer in the signal chain (before or after the Tone Model)
   * Bass frequency, Middle frequency, Treble frequency, Mid Q: fine tuning of the equalizer, see ToneX Pedal documentation
 
-Warning: these parameters are not read from the ToneX Pedal, they are here to avoid using the (sometimes) complex menu system of the pedal, and rely on a more friendly graphical interface.
+**Warning:** these parameters are not read from the ToneX Pedal, they are here to avoid using the (sometimes) complex menu system of the pedal, and rely on a more friendly graphical interface.
 
 # Section 2: Tonex Pedalboard
 
@@ -44,4 +44,11 @@ To turn on/off the Noise Gate, use the toggle button above its name. Just like o
 
 To turn on/off the Compressor, use the toggle button above its name. The other toggle button lets you chose if you want it to be before (Pre) or after (Post) the amp. Just like on the real pedal, you can adjust the threshold, gain and attack parameters.
 
-## 
+## Modulations
+
+To turn on/off the Modulation effect, use the toggle button above its name. The other toggle button lets you chose if you want it to be before (Pre) or after (Post) the amp.
+
+On the lower part of the Modulations subsection is a selector to chose between Chorus, Tremolo, Phaser, Flanger and Rotary.
+Clicking on this selector will chose the effect and send a message to the ToneX Pedal, and also open the corresponding page in the middle of the section, allowing the parameters of the effect to be set.
+
+Notice that you can set all parameters directly in the corresponding page, but the selection of the modulation effect is only affected by the selector in the bottom of the section.
