@@ -99,7 +99,7 @@ This one is a bit tricky to understand, but I hope you will love it.
 
 You absolutely LOVE the pedalboard settings you just created? Save it to apply it easily on another Tone Model of your ToneX Pedal.
 
-Using the circular selector (an encoder),  chose one of the 20 presets, and click the Save button. That's all... in fact not really: also save (Ctrl+S) your layout. Because the presets are saved in your TouchOSC layout, not in your ToneX Pedal (unless you save it into the ToneX Pedal, but that's not my purpose here).
+Using the circular selector (an encoder),  chose one of the 20 presets, and click the Save button. That's all... in fact not really: also save (Ctrl+S) your layout from time to time, and before quitting TouchOSC. This is because the presets are saved in your TouchOSC layout, not in your ToneX Pedal (unless you save it into a preset of the ToneX Pedal, but that's not my purpose here, and we're not talking about the presets inside the pedal).
 
 ## Load a Pedalboard preset
 
