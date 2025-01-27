@@ -12,7 +12,7 @@ On the ToneX Pedal, adjust the MIDI parameters (and the MIDI channel). Then on t
 
 # Overview
 
-
+<img width="1897" alt="ToneX-controler-4-3" src="https://github.com/user-attachments/assets/c8b69d07-b972-4dae-ae39-837feee9ab58" />
 
 There are 3+1 sections in the screen:
 1. Tonex Amplifier: this is where you tweak the parameters for gain, model volume, equalizer.
@@ -21,6 +21,8 @@ There are 3+1 sections in the screen:
 4. The upper right corner shows some MIDI helping tools.
 
 # Section 1: Tonex Amplifier
+
+<img width="1071" alt="Amp section" src="https://github.com/user-attachments/assets/94aecba3-3876-4770-b915-2481d8aaf485" />
 
 Adjust all parameters for the ToneX Model you're using:
 * Gain: same as the Gain button of your pedal
@@ -35,6 +37,8 @@ Adjust all parameters for the ToneX Model you're using:
 
 # Section 2: Tonex Pedalboard
 
+<img width="1761" alt="Pedalboard section" src="https://github.com/user-attachments/assets/2b577e6e-dab1-48cb-80a0-481b4e0f473e" />
+
 Here we go on a new philosophy of the ToneX Pedal: I consider the effects (noise gate, compressor, modulations, delays, reverbs) as a pedalboard, with pedals acting independently of the current Tone Model. It behaves just like it would on a real amp, with pedals before or after the amp.
 
 First, the Pedalboard section includes the BPM setting (and a button for Tap Tempo).
@@ -42,11 +46,15 @@ Then it contains subsections described below.
 
 ## Noise Gate and Compressor
 
+<img width="588" alt="NG Comp section" src="https://github.com/user-attachments/assets/bee6979e-e59e-43ab-bbec-1bdc16528aeb" />
+
 To turn on/off the Noise Gate, use the toggle button above its name. Just like on the real pedal, you can adjust the threshold, release and depth parameters.
 
 To turn on/off the Compressor, use the toggle button above its name. The other toggle button lets you chose if you want it to be before (Pre) or after (Post) the amp. Just like on the real pedal, you can adjust the threshold, gain and attack parameters.
 
 ## Modulations
+
+<img width="410" alt="Modulations section" src="https://github.com/user-attachments/assets/229e79c0-f00e-4c52-bfeb-39ece7279087" />
 
 To turn on/off the Modulation effect, use the toggle button above its name. The other toggle button lets you chose if you want it to be before (Pre) or after (Post) the amp.
 
@@ -57,6 +65,8 @@ Notice that you can set all parameters directly in the corresponding page, but t
 
 ## Delays
 
+<img width="404" alt="Delays section" src="https://github.com/user-attachments/assets/9bcc14b3-5367-46d3-8190-d9ffb09da2d8" />
+
 To turn on/off the Delay effect, use the toggle button above its name. The other toggle button lets you chose if you want it to be before (Pre) or after (Post) the amp.
 
 On the lower part of the Modulations subsection is a selector to chose between Digital Delay and Tape Delay.
@@ -65,6 +75,8 @@ Clicking on this selector will chose the effect and send a message to the ToneX 
 Notice that you can set all parameters directly in the corresponding page, but the selection of the delay effect is only affected by the selector in the bottom of the section.
 
 ## Reverbs
+
+<img width="331" alt="Reverbs section" src="https://github.com/user-attachments/assets/eab7a199-70cd-4a1f-b0ac-7e0c1ca1fe15" />
 
 To turn on/off the Reverb effect, use the toggle button above its name. The other toggle button lets you chose if you want it to be after (Post) the amp, or after (Last) the complete signal chain.
 
@@ -78,6 +90,8 @@ Notice that you can set all parameters directly in the corresponding page, but t
 **Warning:** Once again these parameters are not read from the ToneX Pedal, they are here to avoid using the (sometimes) complex menu system of the pedal, and rely on a more friendly graphical interface, and the presets system (see below).
 
 # Section 3: Presets Manager
+
+<img width="434" alt="Presets section" src="https://github.com/user-attachments/assets/773b61ef-9d6e-4556-ac97-bd208d0db317" />
 
 This one is a bit tricky to understand, but I hope you will love it.
 
@@ -118,6 +132,8 @@ I know it will be fastidious, but it's a tool.
 Want to load the presets automatically when rotating the presets encoder? Click the small "Auto load" toggle.
 
 # MIDI helping tools
+
+<img width="256" alt="MIDI section" src="https://github.com/user-attachments/assets/2f3bcf7d-cd06-4324-b557-f5d915932a15" />
 
 This last section in the upper right corner gives you 3 useful features:
 * MIDI send all: as described above, this button sends all the current Pedalboard parameters to the ToneX Pedal, allowing you to start from a known position. It is helpful when you suspect something was not synchronized with the pedal.
