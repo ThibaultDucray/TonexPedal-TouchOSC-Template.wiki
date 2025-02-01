@@ -1,0 +1,43 @@
+# FAQ for ToneX Pedal TouchOSC layout
+
+## I don't understand what it is...
+
+Have a look at David's video: https://youtu.be/hb8BW53NyOc?si=kmQJ5nAfVDspSbs9
+(thanks to him)
+
+## Why not saving the "Amp section" in the presets?
+
+Because that's not the way I use the pedal. For me, the pedal is an amp. And I consider the effects as a virtual pedal board.
+
+## I'm lost with saving functions
+
+I know. This is tricky to understand.
+
+* First to know: the presets of the ToneX Pedal are not saved in anyway, neither are they read.
+* Second to know: the TouchOSC layout is a ".tosc" file that has to be saved by itself if you want to find it in the same state after a relaunch of TouchOSC. Such as your good old Excel file where you count the sums you invested in guitar gear.
+* Third to know: every time you modify something in the TouchOSC layout (even a simple parameter), you might be asked to save the file.
+* Fourth to know: the "Save prst" button of the layout reads all parameters from the pedalboard section and adds them in a hidden text field somewhere in the layout. Thus, according to second and third points here, you'll have to save the TouchOSC layout file if you're happy with this preset.
+
+## I'm lost with naming function
+
+As said in the documentation page, TouchOSC does not allow to use the keyboard for text input. So, I created a system commonly found on old multieffect devices.
+
+## Why can't we load the preset parameters from the current preset of ToneX Pedal?
+
+This is a limitation of ToneX Pedal: you can't read the content from an external device. The ToneX software does it, using it's own protocol.
+
+## What is the role of the "Auto load" toggle?
+
+If you're happy with your presets and want to use them, toggle on this switch, and simply change the presets to apply them to the pedal, without having to click on the preset button.
+
+## What is the "MIDI send all" button?
+
+There are two cases for which this button is helpful:
+* In the TouchOSC layout, when changing from one preset to another, only the new values of the preset are sent (via MIDI) to the pedal. To send all parameters (if needed because you also changed something on the pedal), use the "MIDI send all" button.
+* If you changed the current patch of the pedal, nothing is sent to it (unless the "Auto MIDI send all" toggle is on). Thus, use the "MIDI send all" button.
+
+## What is the "Auto MIDI send all" toggle?
+
+When changing the current preset on your pedal (I'm talking about the pedal, not the TouchOSC layout presets), you might want to apply the current settings, because you love them (compressor, delay, reverb, whatever your current TouchOSC layout settings are). This toggle automatically sends all the parameters with no need to click on the "MIDI send all" button.
+
+To use this feature, your pedal should be configured on "MIDI THRU MERGE".
