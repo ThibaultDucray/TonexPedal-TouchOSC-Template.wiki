@@ -1,4 +1,4 @@
-# FAQ for ToneX Pedal TouchOSC layout
+FAQ for ToneX Pedal TouchOSC layout
 
 ## I don't understand what it is...
 
@@ -41,6 +41,15 @@ There are two cases for which this button is helpful:
 When changing the current preset on your pedal (I'm talking about the pedal, not the TouchOSC layout presets), you might want to apply the current settings, because you love them (compressor, delay, reverb, whatever your current TouchOSC layout settings are). This toggle automatically sends all the parameters with no need to click on the "MIDI send all" button.
 
 To use this feature, your pedal should be configured on "MIDI THRU MERGE".
+
+## What are the MIDI messages on channel 5 made for?
+
+This is the magic of TouchOSC: you can send messages (on channel 5) to:
+* Select a preset: Program Change <preset_number>
+* Load the preset (if not auto-loaded): Control Change 0 0
+* MIDI send all: Control Change 0 1
+
+This can be helpful if you want to control this TouchOSC layout with a MIDI footswitch.
 
 ## Is it free?
 
