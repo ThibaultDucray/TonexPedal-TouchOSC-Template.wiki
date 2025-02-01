@@ -91,7 +91,7 @@ Notice that you can set all parameters directly in the corresponding page, but t
 
 # Section 3: Presets Manager
 
-![Presets section](https://github.com/user-attachments/assets/635956ab-50fd-49c9-84ca-faa0ddabc201)
+<img width="390" alt="Presets section" src="https://github.com/user-attachments/assets/6d4836d5-ae80-4abd-bcc0-87f76bacf51c" />
 
 This one is a bit tricky to understand, but I hope you will love it.
 
