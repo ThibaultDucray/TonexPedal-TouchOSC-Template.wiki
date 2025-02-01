@@ -12,7 +12,7 @@ On the ToneX Pedal, adjust the MIDI parameters (and the MIDI channel). Then on t
 
 # Overview
 
-<img width="1897" alt="ToneX-controler-4-3" src="https://github.com/user-attachments/assets/c8b69d07-b972-4dae-ae39-837feee9ab58" />
+<img width="1813" alt="ToneX-controler-4-3-1" src="https://github.com/user-attachments/assets/0d7bbd5f-170e-4c47-8ffe-fc803f22c4f0" />
 
 There are 3+1 sections in the screen:
 1. ToneX Amplifier: this is where you tweak the parameters for gain, model volume, equalizer.
@@ -91,7 +91,7 @@ Notice that you can set all parameters directly in the corresponding page, but t
 
 # Section 3: Presets Manager
 
-<img width="434" alt="Presets section" src="https://github.com/user-attachments/assets/773b61ef-9d6e-4556-ac97-bd208d0db317" />
+![Presets section](https://github.com/user-attachments/assets/635956ab-50fd-49c9-84ca-faa0ddabc201)
 
 This one is a bit tricky to understand, but I hope you will love it.
 
