@@ -45,3 +45,15 @@ To use this feature, your pedal should be configured on "MIDI THRU MERGE".
 ## Is it free?
 
 This layout is free. TouchOSC is free on PC and Mac (but you might consider buying a license anyway), and not free on iPhone and Android.
+
+## How can I help?
+
+You're on Github, this is the open source world, you can participate to the project and improve the layout.
+
+## How can I say thank you?
+
+Thanks for asking!
+
+Many ways:
+* listen to our music, this will make me happy: https://walruspark.co/
+* buy my Apple Watch metronome, this will make me happy also: https://tducray.fr/apps/metronom137/
