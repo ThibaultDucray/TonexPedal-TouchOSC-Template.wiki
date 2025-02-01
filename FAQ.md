@@ -41,3 +41,7 @@ There are two cases for which this button is helpful:
 When changing the current preset on your pedal (I'm talking about the pedal, not the TouchOSC layout presets), you might want to apply the current settings, because you love them (compressor, delay, reverb, whatever your current TouchOSC layout settings are). This toggle automatically sends all the parameters with no need to click on the "MIDI send all" button.
 
 To use this feature, your pedal should be configured on "MIDI THRU MERGE".
+
+## Is it free?
+
+This layout is free. TouchOSC is free on PC and Mac (but you might consider buying a license anyway), and not free on iPhone and Android.
