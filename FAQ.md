@@ -13,10 +13,10 @@ Because that's not the way I use the pedal. For me, the pedal is an amp. And I c
 
 I know. This is tricky to understand.
 
-* First to know: the presets of the ToneX Pedal are not saved in anyway, neither are they read.
-* Second to know: the TouchOSC layout is a ".tosc" file that has to be saved by itself if you want to find it in the same state after a relaunch of TouchOSC. Such as your good old Excel file where you count the sums you invested in guitar gear.
-* Third to know: every time you modify something in the TouchOSC layout (even a simple parameter), you might be asked to save the file.
-* Fourth to know: the "Save prst" button of the layout reads all parameters from the pedalboard section and adds them in a hidden text field somewhere in the layout. Thus, according to second and third points here, you'll have to save the TouchOSC layout file if you're happy with this preset.
+* **First** to know: the presets of the ToneX Pedal are not saved in anyway, neither are they read.
+* **Second** to know: the TouchOSC layout is a ".tosc" file that has to be saved by itself if you want to find it in the same state after a relaunch of TouchOSC. Such as your good old Excel file where you count the sums you invested in guitar gear.
+* **Third** to know: every time you modify something in the TouchOSC layout (even a simple parameter), you might be asked to save the file.
+* **Fourth** to know: the "Save prst" button of the layout reads all parameters from the pedalboard section and adds them in a hidden text field somewhere in the layout. Thus, according to second and third points here, you'll have to save the TouchOSC layout file if you're happy with this preset.
 
 ## I'm lost with naming function
 
@@ -28,7 +28,7 @@ This is a limitation of ToneX Pedal: you can't read the content from an external
 
 ## What is the role of the "Auto load" toggle?
 
-If you're happy with your presets and want to use them, toggle on this switch, and simply change the presets to apply them to the pedal, without having to click on the preset button.
+If you're happy with your presets and want to use them, toggle on this switch, and simply change the presets to apply them to the pedal, without having to click on the "Load preset" button.
 
 ## What is the "MIDI send all" button?
 
