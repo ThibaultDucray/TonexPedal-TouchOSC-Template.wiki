@@ -51,7 +51,7 @@ This is the magic of TouchOSC: you can send messages (on channel 5) to:
 
 This can be helpful if you want to control this TouchOSC layout with a MIDI footswitch.
 
-## Why are you talking of bugs in the ToneX Pedal
+## Why are you talking of bugs in the ToneX Pedal?
 
 During the development of this layout I've encountered bugs in the ToneX Pedal:
 * Adjusting the Threshold level of the Compressor via MIDI turns the compressor ON
