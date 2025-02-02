@@ -51,6 +51,15 @@ This is the magic of TouchOSC: you can send messages (on channel 5) to:
 
 This can be helpful if you want to control this TouchOSC layout with a MIDI footswitch.
 
+## Why are you talking of bugs in the ToneX Pedal
+
+During the development of this layout I've encountered bugs in the ToneX Pedal:
+* Adjusting the Threshold level of the Compressor via MIDI turns the compressor ON
+* Adjusting the Mix of one of the Reverbs via MIDI turns the corresponding reverb ON
+* Sending a hundred of MIDI messages with no delay makes the pedal reboot
+
+There are workaround in the layout to avoid these bugs. If you find some more, just open an Issue in Github.
+
 ## Is it free?
 
 This layout is free. TouchOSC is free on PC and Mac (but you might consider buying a license anyway), and not free on iPhone and Android.
