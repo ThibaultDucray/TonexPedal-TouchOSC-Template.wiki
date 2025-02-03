@@ -54,9 +54,9 @@ This can be helpful if you want to control this TouchOSC layout with a MIDI foot
 ## Why are you talking about bugs in the ToneX Pedal?
 
 During the development of this layout I've discovered bugs in the ToneX Pedal:
-* Setting the Threshold level of the Compressor via MIDI turns the compressor ON
-* Setting the Mix of one of the Reverbs via MIDI turns the corresponding reverb ON
-* Sending a hundred of MIDI messages with no delay makes the pedal reboot
+* Setting the compressor threshold level via MIDI turns on the compressor
+* Setting the Mix of one of the Reverbs via MIDI turns on the corresponding reverb
+* Sending a hundred of MIDI messages with no delay between them reboots the pedal
 
 There are workaround in the layout to avoid these bugs. If you find some more, just open an Issue in Github.
 
